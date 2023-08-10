@@ -1,4 +1,4 @@
-Welcome to the survival-project-pack wiki!
+# Welcome to the survival-project-pack wiki!
 
 Here you can read important information about the modpack.
 
