@@ -1,0 +1,1 @@
+* LambDynamicLights does not work with the currently available Sodium version.
